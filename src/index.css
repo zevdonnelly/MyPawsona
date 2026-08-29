@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Sora:wght@600;700&display=swap');
+
+:root {
+  --font-display: 'Sora', 'Trebuchet MS', sans-serif;
+  --font-body: 'Figtree', 'Segoe UI', sans-serif;
+  --ink: #16353a;
+  --ink-soft: #24484e;
+  --muted: #4f6b70;
+  --line: #b7ced1;
+  --accent: #0f6e76;
+  --accent-soft: #d3eef0;
+  --warm: #d97706;
+  --warm-soft: #fef3c7;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #dff0f2;
+}
+
+button,
+input {
+  font: inherit;
+}
